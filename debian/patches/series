@@ -2,3 +2,4 @@
 version_check_on_autopkgtest.patch
 test-32_x509_get_cert_info-allow-single-colon.patch
 test-32_x509_get_cert_info-openssl-3.4.1.patch
+CVE-2026-92292.patch
