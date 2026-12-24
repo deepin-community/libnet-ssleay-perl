@@ -1,11 +1,9 @@
 libnet-ssleay-perl (1.94-3deepin1) unstable; urgency=medium
 
-  * fix(cve): CVE-2026-92292 (unknown) - Net::SSLeay::Handle: verify
-    hostname and port number for proxied requests   Upstream:
-    https://github.com/radiator-software/p5-net-
-    ssleay/commit/ccb170e644b6457b148ba9ed1dc114622d6278d8,https://githu
-    b.com/radiator-software/p5-net-
-    ssleay/commit/5d8ff3ea379816e86f2cd8995cf6401473aed50f
+  * Fix CVE-2026-92292: verify the hostname and port number for proxied
+    requests in Net::SSLeay::Handle.
+    Upstream: https://github.com/radiator-software/p5-net-ssleay/commit/ccb170e644b6457b148ba9ed1dc114622d6278d8
+    Upstream: https://github.com/radiator-software/p5-net-ssleay/commit/5d8ff3ea379816e86f2cd8995cf6401473aed50f
 
  -- deepin-ci-robot <packages@deepin.org>  Mon, 21 Dec 2026 04:03:46 +0800
 
