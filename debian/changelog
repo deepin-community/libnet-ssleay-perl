@@ -4,6 +4,7 @@ libnet-ssleay-perl (1.94-3deepin1) unstable; urgency=medium
     requests in Net::SSLeay::Handle.
     Upstream: https://github.com/radiator-software/p5-net-ssleay/commit/ccb170e644b6457b148ba9ed1dc114622d6278d8
     Upstream: https://github.com/radiator-software/p5-net-ssleay/commit/5d8ff3ea379816e86f2cd8995cf6401473aed50f
+    Upstream: https://github.com/radiator-software/p5-net-ssleay/commit/9cc9071eeb8dc7a22d201e2de6f051ec386f8aeb
 
  -- deepin-ci-robot <packages@deepin.org>  Mon, 21 Dec 2026 04:03:46 +0800
 
